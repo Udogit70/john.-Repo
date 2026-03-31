@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  
+}
+
+.item {
+  width: 120px;
+  background-color: #4337de;
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+  font-size: 24px;
+  color: white;
+}
+
+.item3 {
+  order: -1;
+}
